@@ -19,7 +19,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/PerryLink/dsh-install-audit",
-            "commit": "a54c56423579c3e0ebbcbc97e617f463bf106ff8",
+            "commit": "c0126dd764197b1dd4cf69c24662332b186aca9f",
             "path": "."
           }
         }
@@ -39,7 +39,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/PerryLink/dsh-install-ledger",
-            "commit": "ef8e5e36478673eeebc026ec5231f0e33755a703",
+            "commit": "b6ad9db90677b4c0d0ad2dd1a3483fae55d33074",
             "path": "."
           }
         }
@@ -59,7 +59,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/PerryLink/dsh-review-lenses",
-            "commit": "0275389151ff1d0dbe55ec94074ff323f978ce30",
+            "commit": "43273d33356f4668b8200c623379e3689fb07b16",
             "path": "."
           }
         }
