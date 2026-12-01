@@ -11,7 +11,7 @@ so a package does not need to be on npm first.
 3. Paste:
 
 ```
-https://cdn.jsdelivr.net/gh/PerryLink/dsh-plugin-index@main/index.json
+https://cdn.jsdelivr.net/gh/PerryLink/dsh-plugin-index@v0.1.1/index.json
 ```
 
 The index is a static JSON file; update the `commit` in `versions[]` when a
