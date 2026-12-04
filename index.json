@@ -14,12 +14,12 @@
       "repository": { "url": "https://github.com/PerryLink/dsh-install-audit" },
       "versions": [
         {
-          "version": "0.1.0",
+          "version": "0.1.1",
           "publishTimestamp": 1796116800,
           "source": {
             "type": "git",
             "url": "https://github.com/PerryLink/dsh-install-audit",
-            "commit": "c0126dd764197b1dd4cf69c24662332b186aca9f",
+            "commit": "e2054d797cb21f91b21003699fa557f73a24bd05",
             "path": "."
           }
         }
@@ -34,12 +34,12 @@
       "repository": { "url": "https://github.com/PerryLink/dsh-install-ledger" },
       "versions": [
         {
-          "version": "0.1.0",
+            "version": "0.1.1",
           "publishTimestamp": 1796116800,
           "source": {
             "type": "git",
             "url": "https://github.com/PerryLink/dsh-install-ledger",
-            "commit": "b6ad9db90677b4c0d0ad2dd1a3483fae55d33074",
+            "commit": "ad3e677199a26cb4560a22835098a267b31ab6e5",
             "path": "."
           }
         }
@@ -54,12 +54,12 @@
       "repository": { "url": "https://github.com/PerryLink/dsh-review-lenses" },
       "versions": [
         {
-          "version": "0.1.0",
+            "version": "0.1.1",
           "publishTimestamp": 1796116800,
           "source": {
             "type": "git",
             "url": "https://github.com/PerryLink/dsh-review-lenses",
-            "commit": "43273d33356f4668b8200c623379e3689fb07b16",
+            "commit": "5f447fafccf50c32fb6523e2baa5ff84a6f3ed9d",
             "path": "."
           }
         }
