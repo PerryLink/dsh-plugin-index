@@ -11,15 +11,17 @@
       "description": "Audit a DSH plugin before install: install hooks, permissions and patch diffs.",
       "author": "PerryLink",
       "homepage": "https://github.com/PerryLink/dsh-install-audit#readme",
-      "repository": { "url": "https://github.com/PerryLink/dsh-install-audit" },
+      "repository": {
+        "url": "https://github.com/PerryLink/dsh-install-audit"
+      },
       "versions": [
         {
-          "version": "0.1.1",
-          "publishTimestamp": 1796116800,
+          "version": "0.1.7",
+          "publishTimestamp": 1797293895,
           "source": {
             "type": "git",
             "url": "https://github.com/PerryLink/dsh-install-audit",
-            "commit": "e2054d797cb21f91b21003699fa557f73a24bd05",
+            "commit": "6b688bf67136cf61cabd5e5f821ab1d7e01adb04",
             "path": "."
           }
         }
@@ -31,15 +33,17 @@
       "description": "Install and upgrade provenance ledger for DSH profiles.",
       "author": "PerryLink",
       "homepage": "https://github.com/PerryLink/dsh-install-ledger#readme",
-      "repository": { "url": "https://github.com/PerryLink/dsh-install-ledger" },
+      "repository": {
+        "url": "https://github.com/PerryLink/dsh-install-ledger"
+      },
       "versions": [
         {
-            "version": "0.1.1",
-          "publishTimestamp": 1796116800,
+          "version": "0.1.7",
+          "publishTimestamp": 1797293900,
           "source": {
             "type": "git",
             "url": "https://github.com/PerryLink/dsh-install-ledger",
-            "commit": "ad3e677199a26cb4560a22835098a267b31ab6e5",
+            "commit": "48f652e66978a104781a7254b657f253fc86cfbc",
             "path": "."
           }
         }
@@ -51,15 +55,17 @@
       "description": "SQL migration and secret-leak review lenses for DSH.",
       "author": "PerryLink",
       "homepage": "https://github.com/PerryLink/dsh-review-lenses#readme",
-      "repository": { "url": "https://github.com/PerryLink/dsh-review-lenses" },
+      "repository": {
+        "url": "https://github.com/PerryLink/dsh-review-lenses"
+      },
       "versions": [
         {
-            "version": "0.1.1",
-          "publishTimestamp": 1796116800,
+          "version": "0.1.6",
+          "publishTimestamp": 1797293904,
           "source": {
             "type": "git",
             "url": "https://github.com/PerryLink/dsh-review-lenses",
-            "commit": "5f447fafccf50c32fb6523e2baa5ff84a6f3ed9d",
+            "commit": "cd6e43347f6d8ecc43187c3d3f41b33a8b5ba902",
             "path": "."
           }
         }
@@ -71,15 +77,17 @@
       "description": "Turn a DSH session into an architecture decision record.",
       "author": "PerryLink",
       "homepage": "https://github.com/PerryLink/dsh-decision-record#readme",
-      "repository": { "url": "https://github.com/PerryLink/dsh-decision-record" },
+      "repository": {
+        "url": "https://github.com/PerryLink/dsh-decision-record"
+      },
       "versions": [
         {
-          "version": "0.1.1",
-          "publishTimestamp": 1796116800,
+          "version": "0.1.7",
+          "publishTimestamp": 1797293909,
           "source": {
             "type": "git",
             "url": "https://github.com/PerryLink/dsh-decision-record",
-            "commit": "14fa83a54d698e7f87c7117ece0f5a351d591c2e",
+            "commit": "71095188baa3fdb7cc96f3f86b9201b2ec8c764e",
             "path": "."
           }
         }
